@@ -1,5 +1,5 @@
 /* Kaelthor portal API configuration. Set this to your deployed backend URL. */
-const API = localStorage.getItem('kaelthor_api') || 'http://localhost:3000';
+const API = localStorage.getItem('kaelthor_api') || 'https://velthora-smp-web.onrender.com';
 
 const token = () => localStorage.getItem('kaelthor_token') || '';
 
