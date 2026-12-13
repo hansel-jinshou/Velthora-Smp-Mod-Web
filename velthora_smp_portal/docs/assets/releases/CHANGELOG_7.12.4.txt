@@ -1,0 +1,20 @@
+KAELTHOR: THE 21 CURSED RELICS
+CHANGELOG — VERSION 7.12.4
+
+DAILY VILLAGE CONTRACTS
+- Added a rotating daily supply contract to the Village Quest Board.
+- Added five contract variants: timber, pantry food, forge fuel, night-watch supplies, and mill deliveries.
+- Added per-player contract acceptance and completion tracking.
+- Added item turn-in validation, XP rewards, and Emerald rewards.
+- Daily rotation resets at 00:00 UTC and is persisted in the player's existing dynamic-property state.
+- Existing nine resident commissions remain available and unchanged.
+
+PRESERVATION
+- Preserved all existing classes, skills, weapons, armor, NPCs, quests, Codex, economy, bosses, and settlement generation.
+- Updated Behavior Pack and Resource Pack versions to 7.12.4.
+
+KNOWN LIMITATIONS
+- Daily contracts are supply-delivery objectives; kill, exploration, escort, and multi-stage contracts remain future work.
+- The quest board remains a Codex interface/command rather than a physical block.
+- Custom NPC appearances and schedules remain deferred until the gameplay essentials pass is complete.
+- Static validation does not replace testing in a live Bedrock world or multiplayer server.

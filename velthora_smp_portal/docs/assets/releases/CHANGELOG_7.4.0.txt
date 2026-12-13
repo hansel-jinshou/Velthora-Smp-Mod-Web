@@ -1,0 +1,28 @@
+# Kaelthor RPG Expansion 7.4.0 — Rebuilt
+
+## New in 7.4.0
+- Added six race-specific charm items, one for each race.
+- Added racial stock entries filtered by the player's race and level (level 8+).
+- Added racial charms to the four-slot accessory loadout and passive effect system.
+- The shop now has actual racial stock as well as class-filtered and universal stock.
+
+## Included from 6.7.0–7.3.0
+- Animated Codex idle float and opening controller.
+- Complete class-specific chest, leggings, and boots for all fourteen classes.
+- Fourteen class trinkets and six race charms, with functional accessory slots and passive effects.
+- Race-specific body-mounted capes, mantles, tails, and shrouds with subtle idle sway.
+- Five-node racial and class talent paths: 100 unique passives across 20 trees.
+- Ground-aware starter villages, location-bound safe zones, and periodic hostile mob labeling.
+- Expanded Cursed Crucible awakening arena and post-trial return teleport.
+- Existing forums, requests, brewing, player trading, relics, bosses, quests, commands, and core combat systems retained.
+
+## Validation
+- JavaScript syntax passed (`node --check`).
+- All JSON files parsed successfully.
+- All 100 talent IDs are unique; every talent effect key is supported.
+- All race charm items have item definitions and texture atlas entries.
+- Attachables and animation references checked.
+- MCAddon ZIP integrity checked.
+
+## Notes
+File-level validation only; no in-game Bedrock test has been performed. Back up the world before testing.

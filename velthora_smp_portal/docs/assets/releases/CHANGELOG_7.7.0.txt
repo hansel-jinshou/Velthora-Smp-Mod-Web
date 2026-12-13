@@ -1,0 +1,32 @@
+# Kaelthor RPG Expansion 7.7.0 — Rebuilt
+
+## New in 7.7.0
+- Completed all fourteen class armor sets with matching helmets, chestpieces, leggings, and boots.
+- Added class-filtered helmet stock at level 12+.
+- Added unique helmet textures, icons, and wearable attachables for every class.
+- Added full-set passive bonuses for all fourteen classes when all four matching pieces are equipped.
+- Updated the Codex equipment guide to explain the four-piece class sets and their bonuses.
+- Fixed racial charm mana recovery so its bonus is saved with the player's progression state.
+
+## Included from 6.7.0–7.6.0
+- Animated hand-attached Codex using the holy-text-derived model.
+- Fourteen class trinkets and six race charms with passive effects and four accessory slots.
+- Six race-specific back cosmetics with idle sway.
+- Five-node race and class talent paths: 100 unique passives across 20 trees.
+- Race-, class-, level-filtered shop stock and universal stock.
+- Ground-aware starter settlements, location-bound safe zones, and periodic hostile mob labeling.
+- Expanded Cursed Crucible awakening arena and post-trial return teleport.
+- Safer player trading with incoming inventory-capacity checks.
+- Existing forums, requests, brewing, guilds, player shops, auctions, relics, bosses, quests, commands, and combat retained.
+
+## Validation
+- JavaScript syntax passed (`node --check`).
+- All JSON files parsed successfully.
+- Item IDs checked for duplicates.
+- New class helmet items, attachables, atlas entries, and shop listings checked.
+- All custom attachable geometry references resolve.
+- All 100 talent IDs are unique and use supported effect keys.
+- MCAddon ZIP integrity checked.
+
+## Notes
+File-level validation only; no in-game Bedrock test has been performed. Back up the world before testing.

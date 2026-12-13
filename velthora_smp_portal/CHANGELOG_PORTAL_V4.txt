@@ -1,0 +1,9 @@
+VELTHORA SMP COMMUNITY PORTAL — VERSION 4
+
+- Rebranded the full community portal to Velthora SMP while retaining Kaelthor as the official addon title.
+- Added the official main addon to My Mods with current version and download.
+- Added owner-only official addon publishing in Admin Sanctum, including .mcaddon upload, version, notes, full changelog, backend-hosted download and release history.
+- Locked official release publishing to SoulLibrarian71 / XUID 2535473808293260.
+- Protected the owner account from admin revocation.
+- Expanded Admin Sanctum with community mod moderation, admin grants/revocation, product creation, announcements and audit history.
+- Added backend-first official release data while retaining static release history as preview fallback.

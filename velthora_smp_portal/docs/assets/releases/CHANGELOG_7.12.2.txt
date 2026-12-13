@@ -1,0 +1,23 @@
+KAELTHOR: THE 21 CURSED RELICS
+CHANGELOG — VERSION 7.12.2
+
+VILLAGE LIFE EXPANSION
+- Expanded the village quest-giver roster from five to nine named residents.
+- Added Pella Hearthward, Innkeeper: deliver 8 Bread for XP and cooked food.
+- Added Orrin Mapkeeper, Cartographer: deliver 12 Paper for XP and a Compass.
+- Added Nyra Vell, Apprentice Alchemist: deliver 6 Spider Eyes for XP and Fermented Spider Eyes.
+- Added Garrick Stonewatch, Settlement Guard: deliver 16 Arrows for XP and a Shield.
+- Reused the existing persistent resident-role tags, player-specific quest state, dialogue, acceptance, item turn-in, completion, XP, and reward flow.
+- Added the new residents to newly generated starter villages and to the existing village re-registration/spawn path.
+
+PRESERVATION
+- Preserved the five original residents and their commissions: Elder Rowan, Brunna Ironhand, Mira Greenfield, Toren Ashbow, and Selyra Dawnveil.
+- Preserved existing settlement generation, race-themed palettes, starter farm, settlement markers, safe-zone behavior, Codex, classes, quests, bosses, economy systems, armor collections, and player data format.
+- Updated Behavior Pack and Resource Pack versions to 7.12.2.
+- Corrected README version and content notes to match the 7.12.2 package.
+
+KNOWN LIMITATIONS
+- The nine village commissions are one-time per player. Repeatable daily/weekly contracts, branching village storylines, and a quest board are not included in this release.
+- NPCs use vanilla villager_v2 entities with Kaelthor tags and scripted dialogue; custom NPC models and animations are not included.
+- This package has not been tested in a live Minecraft Bedrock world or dedicated server in this build session. Back up the world and test in a copy first.
+- Confirm compatibility against the target Bedrock version and the manifest's Script API dependencies before deployment.

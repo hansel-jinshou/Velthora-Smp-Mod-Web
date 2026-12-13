@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+:root
+{
+    color-scheme:dark;
+    --bg:#090b0a;
+    --panel:#111612;
+    --panel2:#171e18;
+    --line:#29352c;
+    --gold:#d9bb75;
+    --gold2:#f1dda5;
+    --text:#f0efe7;
+    --muted:#9da99e;
+    --green:#8dbb91;
+    --red:#d17b72;
+    --shadow:0 20px 60px #0006;
+    --sidebar:258px
+}
+*
+{
+    box-sizing:border-box
+}
+html
+{
+    scroll-behavior:smooth
+}
+body
+{
+    margin:0;
+    background:radial-gradient(ellipse at 70% -15%,#39301b55,transparent 42%),var(--bg);
+    color:var(--text);
+    font:15px 'DM Sans',sans-serif
+}
+a
+{
+    color:inherit;
+    text-decoration:none
+}
+button,input,textarea,select
+{
+    font:inherit
+}
+button,a,input,textarea,select
+{
+    -webkit-tap-highlight-color:transparent
+}
+::selection
+{
+    background:#c9a85b55;
+    color:white
+}

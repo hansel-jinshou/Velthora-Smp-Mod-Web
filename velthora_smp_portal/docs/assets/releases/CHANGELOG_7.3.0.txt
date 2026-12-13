@@ -1,0 +1,24 @@
+# Kaelthor RPG Expansion 7.3.0 — Rebuilt
+
+## New in 7.3.0
+- Expanded all six racial talent trees and all fourteen class talent trees to five sequential passive nodes each.
+- Added 60 new race/class passives, bringing the total to 100 nodes across 20 distinct paths.
+- Increased the saved unlocked-talent capacity from 64 to 128 so the expanded trees can be fully persisted.
+- Checked every talent ID for uniqueness and every passive effect against the supported effect map.
+
+## Included from 6.7.0–7.2.0
+- Animated Codex idle float and opening controller.
+- Complete class-specific chest, leggings, and boots for all fourteen classes.
+- Fourteen class trinkets, functional four-slot accessory menu, and passive effects.
+- Race-specific body-mounted capes, mantles, tails, and shrouds with subtle idle sway; the cosmetics use the existing head-slot item and do not consume the chest armor slot.
+- Ground-aware starter villages, location-bound safe zones, and periodic hostile mob labeling.
+- Expanded Cursed Crucible awakening arena and post-trial return teleport.
+
+## Validation
+- JavaScript syntax passed (`node --check`).
+- All JSON files parsed successfully.
+- All 100 talent IDs are unique; all talent effect keys exist.
+- MCAddon ZIP integrity checked.
+
+## Notes
+File-level validation only; no in-game Bedrock test has been performed. Back up the world before testing.

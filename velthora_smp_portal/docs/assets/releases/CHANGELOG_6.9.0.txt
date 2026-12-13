@@ -1,0 +1,23 @@
+# Kaelthor RPG Expansion 6.9.0 — Rebuilt
+
+## New in 6.9.0
+- Added fourteen class-specific trinkets, one for each class.
+- Added class-filtered shop listings (level 14 requirement).
+- Replaced the accessory placeholder with a working four-slot equip/unequip menu.
+- Added passive effects for equipped trinkets, including defense, speed, haste, regeneration, strength, fire resistance, and mana/stamina recovery.
+- Existing Warden's Seal remains supported in the same accessory loadout.
+
+## Included from 6.7.0–6.8.0
+- Animated Codex idle float and book-opening controller.
+- Complete class-specific armor sets: chest, leggings, and boots for all fourteen classes.
+- Class-filtered stock and matching item textures/icons.
+
+## Validation
+- All JSON files parsed successfully.
+- JavaScript syntax passed (`node --check`).
+- New trinket item/texture/shop references checked.
+- Codex animation/controller references checked.
+- MCAddon ZIP integrity checked.
+
+## Notes
+File-level validation only; no live Bedrock in-game test has been performed. Back up the world before testing.

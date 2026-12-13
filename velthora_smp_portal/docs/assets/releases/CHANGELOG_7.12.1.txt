@@ -1,0 +1,28 @@
+KAELTHOR: THE 21 CURSED RELICS
+CHANGELOG — VERSION 7.12.1
+
+VILLAGE NPC & QUEST EXPANSION
+- Added five named village residents to Kaelthor starter settlements:
+  - Elder Rowan, Village Elder
+  - Brunna Ironhand, Village Smith
+  - Mira Greenfield, Farmkeeper
+  - Toren Ashbow, Village Hunter
+  - Selyra Dawnveil, Wayfarer Mage
+- Residents receive persistent role tags so repeated village generation does not intentionally create duplicate quest givers.
+- Added custom interaction dialogue and quest menus for tagged village residents.
+- Added five supply commissions: Rotten Flesh, Iron Ingots, Wheat, Bones, and Amethyst Shards.
+- Added quest acceptance, item delivery, completion state, XP rewards, and item rewards.
+- Added persistent per-player village quest state to the existing RPG player data.
+- Added NPC placement to newly generated starter villages, nearby existing settlements, and players returning to an already registered starter village.
+
+PRESERVATION & COMPATIBILITY
+- Retained existing village generation, settlement markers, race-themed building palettes, farms, and safe-zone behavior.
+- Retained the existing Codex, quests, bosses, economy, classes, and player progression systems.
+- Updated Behavior Pack and Resource Pack versions to 7.12.1.
+- Updated README content and version information.
+
+KNOWN LIMITATIONS
+- NPC quest commissions are currently one-time per player; repeatable daily/weekly contracts are planned for a later update.
+- Residents use vanilla villager entities with Kaelthor tags and scripted dialogue. Their appearance and trading behavior depend on Bedrock's villager implementation.
+- The addon has not been tested in a live Bedrock world or dedicated server in this build session. Back up the world and test on a copy first.
+- Confirm compatibility against the target Bedrock version before deployment.

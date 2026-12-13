@@ -1,0 +1,18 @@
+# Kaelthor RPG Expansion 7.12.0 — Phase 1
+
+## Added
+- Added 21 new complete armor collections (84 wearable items): Umbral Sovereign, Dawnforged Paladin, Bloodmoon Ravager, Tempest Warden, Frostbound Monarch, Thornwild Keeper, Ember Tyrant, Starfall Oracle, Abyssal Leviathan, Grave Regent, Sunspire Sentinel, Runebreaker Artificer, Mirage Dancer, Stormglass Arcanist, Verdant Hierophant, Ashen Phoenix, Celestial Astral, Dread Corsair, Ironroot Colossus, Moonlit Huntress, and Dragonblood Exarch.
+- Added individual item icons and armor texture sheets for each collection.
+- Added optional Novelty API compatibility tags to existing class trinkets and race charms. Novelty is not a hard dependency.
+- Added set/theme identifiers to armor pieces as groundwork for future set-bonus logic.
+
+## Compatibility and limitations
+- Existing item identifiers, pack UUIDs, script code, and prior systems were preserved.
+- This phase uses the existing Bedrock armor geometry families with distinct per-set texture art; bespoke sculpted silhouettes and set-bonus gameplay are not claimed as complete.
+- Creative inventory organization uses supported vanilla equipment groups. Custom creative tabs are not exposed by the current Bedrock item menu schema.
+- Novelty API's current published line is version 1.5 for Bedrock 26.3+; the base pack does not bundle it. Install a compatible Novelty Behavior/Resource pair separately if desired.
+- No live Bedrock world or dedicated-server test was possible here. Validate rendering, armor slots, and pack activation in a copied world before production use.
+
+## Preserved
+- Existing weapons, relics, bosses, commands, quests, economy systems, player data, and Codex scripts.
+- The separate future-update system explicitly excluded from this release.

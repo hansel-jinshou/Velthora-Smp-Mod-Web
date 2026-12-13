@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#0b0d0c" name="theme-color"/>
+  <title>
+   Browse Mods &middot; Velthora SMP
+  </title>
+  <link href="../assets/css/theme.css" rel="stylesheet"/>
+  <link href="../assets/css/portal.css" rel="stylesheet"/>
+ </head>
+ <body data-page="browse">
+  <div id="app-shell">
+   <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+     <span class="brand-mark">
+      V
+     </span>
+     <span>
+      VELTHORA
+      <small>
+       COMMUNITY PORTAL
+      </small>
+     </span>
+    </a>
+    <div class="sidebar-label">
+     MAIN
+    </div>
+    <nav aria-label="Main navigation" id="side-nav">
+    </nav>
+    <div class="sidebar-bottom">
+     <div id="account-state">
+     </div>
+     <a href="settings.html">
+      ⚙ Settings
+     </a>
+     <div class="server-mini">
+      <span class="online-dot">
+      </span>
+      <span>
+       VELTHORA SMP
+      </span>
+      <small>
+       BEDROCK COMMUNITY
+      </small>
+     </div>
+    </div>
+   </aside>
+   <button aria-label="Close navigation" class="sidebar-scrim" id="sidebar-scrim">
+   </button>
+   <main class="main-area">
+    <header class="mobile-header">
+     <button aria-label="Open navigation" class="icon-button" id="nav-toggle">
+      ☰
+     </button>
+     <a class="mobile-brand" href="index.html">
+      VELTHORA
+     </a>
+     <a class="mobile-account" href="login.html">
+      Sign in
+     </a>
+    </header>
+    <div class="topline">
+     <button aria-label="Toggle sidebar" class="icon-button" id="sidebar-toggle">
+      ☰
+     </button>
+     <span>
+      Discover creations from the Velthora community.
+     </span>
+     <div>
+      <a href="friends.html">
+       Friends
+      </a>
+      <a href="mail.html">
+       Mail
+      </a>
+      <a href="login.html">
+       Account
+      </a>
+     </div>
+    </div>
+    <div class="content-wrap">
+     <section class="page-intro">
+      <span class="eyebrow">
+       COMMUNITY WORKSHOP
+      </span>
+      <h1>
+       Browse
+       <em>
+        Mods
+       </em>
+      </h1>
+      <p>
+       Explore player-made addons. Open a listing to read its details, view media and download the pack.
+      </p>
+     </section>
+     <div class="toolbar">
+      <input id="query" placeholder="Search mods, creators or descriptions" type="search"/>
+      <button class="button" id="search">
+       Search
+      </button>
+      <button class="button button-quiet" id="show-upload">
+       ＋ Publish a mod
+      </button>
+     </div>
+     <section class="panel hidden" id="upload-panel">
+      <h2>
+       Publish a mod
+      </h2>
+      <p class="muted">
+       Upload your .mcaddon from this device. Add a clear description so players know what they're installing.
+      </p>
+      <form class="form-grid" id="mod-form">
+       <label>
+        Mod name
+        <input maxlength="90" name="title" required=""/>
+       </label>
+       <label>
+        Version
+        <input name="version" placeholder="1.0.0" required=""/>
+       </label>
+       <label>
+        Category
+        <select name="category">
+         <option>
+          Addon
+         </option>
+         <option>
+          Adventure
+         </option>
+         <option>
+          Weapons
+         </option>
+         <option>
+          Magic
+         </option>
+         <option>
+          Resource Pack
+         </option>
+         <option>
+          Utility
+         </option>
+        </select>
+       </label>
+       <label class="span-2">
+        Description
+        <textarea maxlength="4000" name="description" required=""></textarea>
+       </label>
+       <label class="span-2">
+        .MCADDON file
+        <input accept=".mcaddon" name="file" required="" type="file"/>
+       </label>
+       <div class="span-2">
+        <button class="button">
+         Publish to Browse
+        </button>
+        <p class="status" id="upload-status">
+        </p>
+       </div>
+      </form>
+     </section>
+     <section class="panel" id="official-release">
+      <span class="eyebrow">
+       OFFICIAL VELTHORA SMP ADDON
+      </span>
+      <h2>
+       Kaelthor: The 21 Cursed Relics
+      </h2>
+      <p class="muted">
+       Loading current official addon release&hellip;
+      </p>
+     </section>
+     <div class="section-heading compact">
+      <h2>
+       Community catalogue
+      </h2>
+      <a href="my-mods.html">
+       My Mods &rarr;
+      </a>
+     </div>
+     <div class="mod-grid" id="mods">
+      <p class="muted">
+       Loading catalogue&hellip;
+      </p>
+     </div>
+     <footer class="site-footer">
+      VELTHORA
+      <span>
+       &middot;
+      </span>
+      VELTHORA SMP
+      <span>
+       &middot;
+      </span>
+      The world beyond the veil
+     </footer>
+    </div>
+   </main>
+  </div>
+  <script defer="" src="../assets/js/api.js">
+  </script>
+  <script defer="" src="../assets/js/pages.js">
+  </script>
+ </body>
+</html>
+

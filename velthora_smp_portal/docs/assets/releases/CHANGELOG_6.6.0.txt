@@ -1,0 +1,45 @@
+KAELTHOR: THE 21 CURSED RELICS — REBUILT 6.6.0
+
+This rebuild starts from the recovered 6.1.0 archive. It preserves the original pack UUIDs, namespace, and all untouched BP/RP assets.
+
+6.2.0 — Starter settlements and enemy levels
+- Adds six race-themed starter settlement styles, generated around each player's first spawn.
+- Adds readable hostile mob levels and tiered effects. Hostiles near a tagged starter settlement remain level 1.
+
+6.3.0 — Awakening dungeon
+- Class awakening constructs the Cursed Crucible arena and starts the Ashen Warden trial inside it.
+- Awakening credit is restricted to the player who started that trial.
+
+6.4.0 — Player trading
+- Adds Player Trading to Codex > Economy.
+- Players send offers, the recipient chooses their side, and the recipient confirms the exchange.
+- Inventory counts are revalidated immediately before exchange; pending offers do not remove items and expire after ten minutes.
+- Only ordinary stackable items are accepted, excluding durable, named, enchanted/lore-bearing equipment so item metadata is not silently lost.
+- Bloodiron is handled in a separate currency field. Players can cancel outgoing offers.
+
+6.5.0 — Awakened class skills
+- Adds one distinct awakened skill for each of the fourteen classes.
+- Skills unlock when the class awakening trial is completed and can be equipped through the existing Skills menu.
+- Area-damage awakened skills target hostile mobs and Kaelthor bosses, not nearby players.
+
+6.6.0 — Expanded passive talent paths
+- Expands all six race trees and fourteen class trees from two to five sequential nodes each.
+- Adds sixty new passive talents across the twenty paths, including defensive, movement, vision, breathing, and environmental effects.
+- Later nodes correctly remain locked until the previous node is unlocked.
+
+Preserved from 6.1.0:
+- Existing 21 cursed relics, bosses, structures, commands, combat, mana/stamina, race/class assignment, ranks, existing talent trees, shops, markets, guilds, forums, requests, crafting, brewing, weapons, armor, and resource assets.
+
+Validation performed:
+- JavaScript syntax check (node --check).
+- JSON parse check for all 179 behavior/resource pack JSON files.
+- MCAddon ZIP integrity check.
+- Source comparison confirms only the intended main script and BP manifest were changed; all other 6.1.0 pack files are retained.
+
+Still to rebuild:
+- Animated Codex opening and expanded skill-selection animations.
+- Complete multi-piece class armor sets and expanded accessory collection.
+- Additional starter-village placement across the wider world beyond each player's first-spawn settlement.
+- Further dungeon/world content and full in-game balance testing.
+
+No in-game Bedrock test has been performed. Install and test in a copy of your world before deploying to a live server.

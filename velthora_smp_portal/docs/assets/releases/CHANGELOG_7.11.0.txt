@@ -1,0 +1,30 @@
+# Kaelthor RPG Expansion 7.11.0 — Rebuilt
+
+## New in 7.11.0
+- Players who walk into a marked settlement radius are now automatically assigned that village's safe-zone coordinates.
+- Safe-zone ownership updates when a player moves between settlements, so low-level mob protection follows the nearest village rather than a previously visited location.
+- The settlement marker search radius now covers the full 40-block safe-zone boundary.
+
+## Included from 6.7.0–7.10.0
+- Animated hand-attached Codex using the holy-text-derived model.
+- Complete four-piece class armor sets for all fourteen classes, with class-specific full-set bonuses.
+- Fourteen class trinkets and six race charms with passive effects and four accessory slots.
+- Six race-specific back cosmetics with idle sway.
+- Five-node race and class talent paths: 100 unique passives across 20 trees.
+- Race-, class-, level-filtered shop stock plus universal stock.
+- Ground-aware starter settlements, location-bound safe zones, periodic hostile mob labeling, and admin village generation command.
+- Expanded Cursed Crucible awakening arena and post-trial return teleport.
+- Safer player trading with incoming inventory-capacity checks.
+- Existing forums, requests, brewing, guilds, player shops, auctions, relics, bosses, quests, commands, and combat retained.
+
+## Validation
+- JavaScript syntax passed (`node --check`).
+- All JSON files parsed successfully.
+- All item IDs are unique.
+- New class helmet items, attachables, atlas entries, and shop listings checked.
+- All custom attachable geometry references resolve.
+- All 100 talent IDs are unique and use supported effects.
+- MCAddon ZIP integrity checked.
+
+## Notes
+File-level validation only; no in-game Bedrock test has been performed. Back up your world before testing.

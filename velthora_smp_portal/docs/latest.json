@@ -1,0 +1,8 @@
+{
+  "version": "7.12.7",
+  "date": "2026-12-13",
+  "title": "Kaelthor RPG Expansion 7.12.7",
+  "file": "assets/mods/Kaelthor_RPG_Expansion_7.12.7_VELTHORA_SMP.mcaddon",
+  "changelog": "assets/releases/CHANGELOG_7.12.7.txt",
+  "notes": "Added the /kaelthor:version command with the installed addon version and Velthora SMP server details; all existing systems are preserved."
+}

@@ -1,0 +1,11 @@
+backend/.env
+backend/data/*
+!backend/data/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+node_modules/
+
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db

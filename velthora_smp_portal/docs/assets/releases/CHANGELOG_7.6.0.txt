@@ -1,0 +1,29 @@
+# Kaelthor RPG Expansion 7.6.0 — Rebuilt
+
+## New in 7.6.0
+- Corrected the Codex attachable geometry hierarchy with the special `rightitem` root.
+- Re-parented the existing holy-text model cubes beneath the hand root so the 3D Codex follows the player's hand rather than relying on unbound geometry.
+- Preserved the existing Codex idle/open animations and animation controller.
+
+## Included from 6.7.0–7.5.0
+- Animated Codex with the converted holy-text model.
+- Complete class armor sets for all fourteen classes.
+- Fourteen class trinkets and six race charms, all integrated into four accessory slots.
+- Race-filtered, class-filtered, level-filtered, and universal shop stock.
+- Six race appearances with back cosmetics and idle sway.
+- Five-node race and class talent trees: 100 unique passives.
+- Ground-aware starter settlements, location-bound low-level safe zones, and periodic hostile mob labeling.
+- Detailed Cursed Crucible awakening arena and post-trial return.
+- Inventory-capacity preflight for fair multiplayer item trading.
+- Existing forums, requests, brewing, guilds, player shops, auctions, relics, bosses, quests, commands, and core combat retained.
+
+## Validation
+- JavaScript syntax passed (`node --check`).
+- All JSON files parsed successfully.
+- All attachable geometry references resolve to a geometry file.
+- Codex `rightitem` root and animation references checked.
+- Race cosmetic body bones and idle animation references checked.
+- MCAddon ZIP integrity checked.
+
+## Notes
+File-level validation only; no in-game Bedrock test has been performed. Back up the world before testing.

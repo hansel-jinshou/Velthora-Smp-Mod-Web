@@ -1,0 +1,11 @@
+KAELTHOR: THE 21 CURSED RELICS — CHANGELOG 7.12.5
+
+ESSENTIAL SPELL ANIMATION PASS
+- Added ten distinct school-specific player casting poses: Arcane, Blood, Shadow, Flame, Frost, Lightning, Holy, Cursed, Void, and Nature.
+- Spellbook casts now request the matching school animation, with a fallback to the shared spell-cast pose.
+- Added a brief, timed cast-aura particle flourish at the caster to make spell activation more legible.
+- Kept existing projectile trails, impact callbacks, school effects, mana costs, cooldowns, and progression intact.
+
+VALIDATION
+- Static JavaScript syntax, JSON parsing, and package integrity checks performed.
+- Not tested in a live Minecraft Bedrock world. Player animation playback and particle visibility must still be confirmed in-game on the target Bedrock version.

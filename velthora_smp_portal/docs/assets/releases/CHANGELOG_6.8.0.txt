@@ -1,0 +1,20 @@
+# Kaelthor RPG Expansion 6.8.0 — Rebuilt
+
+## Included
+- Rebuilt from the recoverable 6.1.0 addon and the previously reconstructed 6.6.0 baseline.
+- Added Codex idle float and opening animation controller using the existing holy-text-derived Bedrock geometry.
+- Added matching leggings and boots for all 14 classes (28 new wearable items).
+- Added class-filtered shop stock for the new class armor pieces.
+- Added unique class palette textures and item icons for every new piece.
+- Preserved the existing behavior/resource pack UUIDs, original assets, relics, commands, progression, and mechanics.
+
+## Validation performed
+- JavaScript syntax check (`node --check`).
+- Parsed every JSON file.
+- Checked every new armor item has a texture-atlas entry and attachable.
+- Checked Codex attachable animation/controller references.
+- Checked MCAddon ZIP integrity.
+
+## Notes
+- This is a file-level validation, not an in-game Bedrock test.
+- Back up the world before testing. Existing saved player/world data is not modified by this package build.

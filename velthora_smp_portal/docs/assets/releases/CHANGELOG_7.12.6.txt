@@ -1,0 +1,16 @@
+KAELTHOR: THE 21 CURSED RELICS — CHANGELOG 7.12.6
+
+VELTHORA COMMUNITY PORTAL PREPARATION
+- Added /kaelthor:community to show the official Velthora Bedrock server address and explain portal/bridge setup.
+- Updated Behavior Pack and Resource Pack versions to 7.12.6.
+- Prepared the addon release alongside the Kaelthor Community Portal v3.
+
+INTEGRATION STATUS
+- The portal backend includes authenticated player-sync and item-delivery bridge endpoints.
+- This addon release does not yet send XUID, password, balance, guild membership or item-delivery data to the backend.
+- A trusted Bedrock server bridge and deployment URL/token must be configured before those systems can become live.
+- Do not treat /kaelthor:community as a login or password-link command.
+
+VALIDATION
+- JavaScript syntax, JSON parsing and package archive integrity checked.
+- Not tested in a live Bedrock world/server.

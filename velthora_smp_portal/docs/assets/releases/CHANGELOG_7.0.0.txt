@@ -1,0 +1,25 @@
+# Kaelthor RPG Expansion 7.0.0 — Rebuilt
+
+## New in 7.0.0
+- Starter settlements now search for safe surface ground before placing structures.
+- Settlement generation now reuses a nearby bell hub instead of stacking another village on top of an existing settlement.
+- Added starter farm plots, crops, service stations, and settlement lighting.
+- Starter-zone protection is now tied to saved village coordinates rather than following a player everywhere.
+- Existing players with the older starter-village tag can recover their nearby village coordinates when a bell hub is found.
+- Added a periodic nearby-hostile scan so mobs already present when a player arrives can still receive level labels.
+
+## Included from 6.7.0–6.9.0
+- Animated Codex idle float and opening controller.
+- Complete class-specific chest, leggings, and boots for all fourteen classes.
+- Fourteen class trinkets, functional four-slot accessory menu, and passive effects.
+- Class-filtered shop stock for armor and trinkets.
+- Starter settlements, awakening arena, expanded skills, talent nodes, mob levels, and multiplayer trading from the rebuilt baseline.
+
+## Validation
+- JavaScript syntax passed (`node --check`).
+- All JSON files parsed successfully.
+- New item IDs, item atlas entries, attachables, and Codex animation references checked.
+- MCAddon archive integrity checked.
+
+## Notes
+This is file-level validation only. A real Bedrock world/server test is still required. Back up the world before testing.

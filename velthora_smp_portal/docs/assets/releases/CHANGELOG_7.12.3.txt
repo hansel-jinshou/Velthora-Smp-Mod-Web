@@ -1,0 +1,20 @@
+KAELTHOR: THE 21 CURSED RELICS
+CHANGELOG — VERSION 7.12.3
+
+VILLAGE QUEST BOARD
+- Added a Village Quest Board entry to the main Kaelthor Codex menu.
+- Added /kaelthor:questboard for players to open the commission board directly.
+- Board lists all nine village residents and displays each player's quest status: available, in progress, or complete.
+- Selecting a resident opens their existing dialogue, quest acceptance, supply turn-in, and reward flow.
+- Quest state remains player-specific and uses the existing persistent villageQuests data.
+
+PRESERVATION
+- Preserved all nine village residents, their individual commissions, rewards, and settlement spawn logic.
+- Preserved existing player data, combat, classes, weapons, armor, Codex menus, economy, bosses, and world generation.
+- Updated Behavior Pack and Resource Pack header versions to 7.12.3.
+
+KNOWN LIMITATIONS
+- The board is currently a Codex menu and command, not yet a physical placeable board block.
+- Village quests remain one-time commissions; daily/weekly repeatable contracts and branching story quests remain future essentials.
+- NPCs still use tagged vanilla villager_v2 entities; custom visuals are intentionally deferred until the essentials pass is complete.
+- This build has passed static syntax/JSON/archive checks only; live Bedrock world and multiplayer testing are still required.

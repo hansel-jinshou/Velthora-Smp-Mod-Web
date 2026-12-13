@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#0b0d0c" name="theme-color"/>
+  <title>
+   Chats &middot; Velthora SMP
+  </title>
+  <link href="../assets/css/theme.css" rel="stylesheet"/>
+  <link href="../assets/css/portal.css" rel="stylesheet"/>
+ </head>
+ <body data-page="chats">
+  <div id="app-shell">
+   <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+     <span class="brand-mark">
+      V
+     </span>
+     <span>
+      VELTHORA
+      <small>
+       COMMUNITY PORTAL
+      </small>
+     </span>
+    </a>
+    <div class="sidebar-label">
+     MAIN
+    </div>
+    <nav aria-label="Main navigation" id="side-nav">
+    </nav>
+    <div class="sidebar-bottom">
+     <div id="account-state">
+     </div>
+     <a href="settings.html">
+      ⚙ Settings
+     </a>
+     <div class="server-mini">
+      <span class="online-dot">
+      </span>
+      <span>
+       VELTHORA SMP
+      </span>
+      <small>
+       BEDROCK COMMUNITY
+      </small>
+     </div>
+    </div>
+   </aside>
+   <button aria-label="Close navigation" class="sidebar-scrim" id="sidebar-scrim">
+   </button>
+   <main class="main-area">
+    <header class="mobile-header">
+     <button aria-label="Open navigation" class="icon-button" id="nav-toggle">
+      ☰
+     </button>
+     <a class="mobile-brand" href="index.html">
+      VELTHORA
+     </a>
+     <a class="mobile-account" href="login.html">
+      Sign in
+     </a>
+    </header>
+    <div class="topline">
+     <button aria-label="Toggle sidebar" class="icon-button" id="sidebar-toggle">
+      ☰
+     </button>
+     <span>
+      Three ways to stay connected.
+     </span>
+     <div>
+      <a href="friends.html">
+       Friends
+      </a>
+      <a href="mail.html">
+       Mail
+      </a>
+      <a href="login.html">
+       Account
+      </a>
+     </div>
+    </div>
+    <div class="content-wrap">
+     <section class="page-intro">
+      <span class="eyebrow">
+       LIVE COMMUNICATIONS
+      </span>
+      <h1>
+       Player
+       <em>
+        Chats
+       </em>
+      </h1>
+      <p>
+       Choose a public room, a guild channel or a private conversation with a friend.
+      </p>
+     </section>
+     <div class="chat-tabs">
+      <button class="tab active" data-chat="public">
+       Public chat
+      </button>
+      <button class="tab" data-chat="guild">
+       Guild chat
+      </button>
+      <button class="tab" data-chat="friends">
+       Friend chat
+      </button>
+     </div>
+     <section class="panel">
+      <div class="row-between" id="chat-context">
+       <div>
+        <h2 id="chat-title">
+         Public Chat
+        </h2>
+        <p class="muted" id="chat-description">
+         Talk with everyone online.
+        </p>
+       </div>
+       <a class="text-link" href="friends.html">
+        ＋ Add friends
+       </a>
+      </div>
+      <div class="hidden" id="guild-picker">
+       <label>
+        Guild channel
+        <input id="guild-name" placeholder="Enter your guild name"/>
+       </label>
+      </div>
+      <div class="hidden" id="friend-picker">
+       <label>
+        Friend username
+        <input id="friend-name" placeholder="Friend's Bedrock username"/>
+       </label>
+      </div>
+      <div class="chat-window" id="messages">
+      </div>
+      <form class="chat-compose" id="chat-form">
+       <input id="message" maxlength="2000" placeholder="Write a message&hellip;" required=""/>
+       <button class="button">
+        Send
+       </button>
+      </form>
+      <p class="status" id="chat-status">
+      </p>
+     </section>
+     <footer class="site-footer">
+      VELTHORA
+      <span>
+       &middot;
+      </span>
+      VELTHORA SMP
+      <span>
+       &middot;
+      </span>
+      The world beyond the veil
+     </footer>
+    </div>
+   </main>
+  </div>
+  <script defer="" src="../assets/js/api.js">
+  </script>
+  <script defer="" src="../assets/js/pages.js">
+  </script>
+ </body>
+</html>
+

@@ -1,0 +1,142 @@
+{
+  "releases": [
+    {
+      "v": "7.12.7",
+      "file": "CHANGELOG_7.12.7.txt",
+      "date": "2026-12-13",
+      "title": "Velthora SMP community release update"
+    },
+    {
+      "v": "7.12.6",
+      "file": "CHANGELOG_7.12.6.txt",
+      "date": "2026-12-13",
+      "title": "Velthora community portal preparation"
+    },
+    {
+      "v": "7.12.5",
+      "file": "CHANGELOG_7.12.5.txt",
+      "date": "2026-12-13",
+      "title": "Essential spell animation pass"
+    },
+    {
+      "v": "7.12.4",
+      "file": "CHANGELOG_7.12.4.txt",
+      "date": "2026-12-13",
+      "title": "Daily village contracts"
+    },
+    {
+      "v": "7.12.3",
+      "file": "CHANGELOG_7.12.3.txt",
+      "date": "2026-12-13",
+      "title": "Village quest board"
+    },
+    {
+      "v": "7.12.2",
+      "file": "CHANGELOG_7.12.2.txt",
+      "date": "2026-12-13",
+      "title": "Village life expansion"
+    },
+    {
+      "v": "7.12.1",
+      "file": "CHANGELOG_7.12.1.txt",
+      "date": "2026-12-13",
+      "title": "Village NPC & quest expansion"
+    },
+    {
+      "v": "7.12.0",
+      "file": "CHANGELOG_7.12.0.txt",
+      "date": "2026-12-13",
+      "title": "21 additional armor collections"
+    },
+    {
+      "v": "7.11.0",
+      "file": "CHANGELOG_7.11.0.txt",
+      "date": "2026-12-13",
+      "title": "Rebuilt release"
+    },
+    {
+      "v": "7.10.0",
+      "file": "CHANGELOG_7.10.0.txt",
+      "date": "2026-12-13",
+      "title": "Settlement marker & RPG systems"
+    },
+    {
+      "v": "7.9.0",
+      "file": "CHANGELOG_7.9.0.txt",
+      "date": "2026-12-13",
+      "title": "Village generation command"
+    },
+    {
+      "v": "7.8.0",
+      "file": "CHANGELOG_7.8.0.txt",
+      "date": "2026-12-13",
+      "title": "Hostile mob coverage fixes"
+    },
+    {
+      "v": "7.7.0",
+      "file": "CHANGELOG_7.7.0.txt",
+      "date": "2026-12-13",
+      "title": "Complete class armor sets"
+    },
+    {
+      "v": "7.6.0",
+      "file": "CHANGELOG_7.6.0.txt",
+      "date": "2026-12-13",
+      "title": "Codex attachable correction"
+    },
+    {
+      "v": "7.5.0",
+      "file": "CHANGELOG_7.5.0.txt",
+      "date": "2026-12-13",
+      "title": "Racial charms & safer trading"
+    },
+    {
+      "v": "7.4.0",
+      "file": "CHANGELOG_7.4.0.txt",
+      "date": "2026-12-13",
+      "title": "Racial cosmetics & progression"
+    },
+    {
+      "v": "7.3.0",
+      "file": "CHANGELOG_7.3.0.txt",
+      "date": "2026-12-13",
+      "title": "Racial charms and accessory progression"
+    },
+    {
+      "v": "7.2.0",
+      "file": "CHANGELOG_7.2.0.txt",
+      "date": "2026-12-13",
+      "title": "Class armor and accessories"
+    },
+    {
+      "v": "7.1.0",
+      "file": "CHANGELOG_7.1.0.txt",
+      "date": "2026-12-13",
+      "title": "Cursed Crucible expansion"
+    },
+    {
+      "v": "7.0.0",
+      "file": "CHANGELOG_7.0.0.txt",
+      "date": "2026-12-13",
+      "title": "Starter settlement improvements"
+    },
+    {
+      "v": "6.9.0",
+      "file": "CHANGELOG_6.9.0.txt",
+      "date": "2026-12-13",
+      "title": "Class trinkets & accessory menu"
+    },
+    {
+      "v": "6.8.0",
+      "file": "CHANGELOG_6.8.0.txt",
+      "date": "2026-12-13",
+      "title": "Class armor & animated Codex"
+    },
+    {
+      "v": "6.6.0",
+      "file": "CHANGELOG_6.6.0.txt",
+      "date": "2026-12-13",
+      "title": "Expanded passive talent paths"
+    }
+  ]
+}

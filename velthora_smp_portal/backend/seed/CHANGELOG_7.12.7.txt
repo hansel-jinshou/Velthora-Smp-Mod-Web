@@ -1,0 +1,10 @@
+KAELTHOR: THE 21 CURSED RELICS — CHANGELOG 7.12.7
+
+VELTHORA SMP COMMUNITY RELEASE UPDATE
+- Added an in-game /kaelthor:version command that displays the installed Kaelthor addon version and Velthora SMP server connection details.
+- Kept /kaelthor:community as the player-facing server/community information command.
+- Updated the pack metadata to version 7.12.7 while preserving the existing behavior pack, resource pack, gameplay systems, spell animations, quests, classes, armor, and world content.
+
+VALIDATION
+- JavaScript syntax, manifest JSON, and package archive integrity checks performed.
+- Not tested in a live Minecraft Bedrock world. Command registration and chat output must still be confirmed on the target Bedrock version.

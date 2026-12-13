@@ -1,0 +1,35 @@
+KAELTHOR COMMUNITY PORTAL — VERSION 3
+
+NAVIGATION & DESIGN
+- Restored the real landing page instead of redirecting visitors to Browse.
+- Replaced the crowded top navigation with a collapsible desktop sidebar and mobile drawer.
+- Added refined dark-fantasy styling, responsive layouts, subtle transitions and lightweight motion.
+- Formatted the HTML, CSS and JavaScript into readable, indented source files and organised the folders.
+
+MODS
+- Browse is the player-made mod catalogue and includes an upload form for .mcaddon files.
+- Added My Mods for creators to view their published listings.
+- Kept Import Mods separate: it selects a file on the user's device for Minecraft import and does not publish it.
+- Kept changelogs in the separate mod update workflow.
+- Added the official Kaelthor 7.12.6 download to Browse.
+
+COMMUNITY
+- Publish is now Create Post for forum topics, not mod uploads.
+- Added image/video attachments to forum posts (up to six files, 25 MB each). These are website-only and are not shown in-game.
+- Added a dedicated Friends page and friend request/accept APIs.
+- Split chat into Public, Guild and Friend chats. Friend DMs require accepted friend requests; guild chat rooms require bridge-synced membership.
+- Added My Mods, player search, leaderboards, announcements and the update history pages.
+
+ECONOMY & ADMIN
+- Preserved wallet, shop, cart, checkout, mail receipts, delivery queue and trade-offer backend foundations.
+- Expanded Admin Sanctum with product creation, mod moderation, announcements, admin grants and audit history.
+- Added Settings control for the hosted backend API URL.
+
+BEDROCK ADDON
+- Updated Kaelthor Behavior Pack and Resource Pack version to 7.12.6.
+- Added /kaelthor:community to show the Velthora server address and explain portal bridge setup.
+- The addon does not yet implement /password HTTP linking or live economy/player synchronization. A trusted bridge for the actual server runtime is still required.
+
+VALIDATION
+- JavaScript syntax, JSON parsing, SQLite schema execution, HTML local-reference checks and ZIP integrity checks performed.
+- No live backend deployment or Minecraft server test performed.

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#0b0d0c" name="theme-color"/>
+  <title>
+   Admin Sanctum &middot; Velthora SMP
+  </title>
+  <link href="../assets/css/theme.css" rel="stylesheet"/>
+  <link href="../assets/css/portal.css" rel="stylesheet"/>
+ </head>
+ <body data-page="admin">
+  <div id="app-shell">
+   <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+     <span class="brand-mark">
+      V
+     </span>
+     <span>
+      VELTHORA
+      <small>
+       COMMUNITY PORTAL
+      </small>
+     </span>
+    </a>
+    <div class="sidebar-label">
+     MAIN
+    </div>
+    <nav aria-label="Main navigation" id="side-nav">
+    </nav>
+    <div class="sidebar-bottom">
+     <div id="account-state">
+     </div>
+     <a href="settings.html">
+      ⚙ Settings
+     </a>
+     <div class="server-mini">
+      <span class="online-dot">
+      </span>
+      <span>
+       VELTHORA SMP
+      </span>
+      <small>
+       BEDROCK COMMUNITY
+      </small>
+     </div>
+    </div>
+   </aside>
+   <button aria-label="Close navigation" class="sidebar-scrim" id="sidebar-scrim">
+   </button>
+   <main class="main-area">
+    <header class="mobile-header">
+     <button aria-label="Open navigation" class="icon-button" id="nav-toggle">
+      ☰
+     </button>
+     <a class="mobile-brand" href="index.html">
+      VELTHORA
+     </a>
+     <a class="mobile-account" href="login.html">
+      Sign in
+     </a>
+    </header>
+    <div class="topline">
+     <button aria-label="Toggle sidebar" class="icon-button" id="sidebar-toggle">
+      ☰
+     </button>
+     <span>
+      Velthora SMP owner and staff control centre.
+     </span>
+     <div>
+      <a href="friends.html">
+       Friends
+      </a>
+      <a href="mail.html">
+       Mail
+      </a>
+      <a href="login.html">
+       Account
+      </a>
+     </div>
+    </div>
+    <div class="content-wrap">
+     <section class="page-intro">
+      <span class="eyebrow">
+       RESTRICTED ACCESS
+      </span>
+      <h1>
+       Admin
+       <em>
+        Sanctum
+       </em>
+      </h1>
+      <p>
+       Owner: SoulLibrarian71 · XUID 2535473808293260. The owner can publish the official main addon; authorised admins can manage community content.
+      </p>
+     </section>
+     <div class="stat-grid" id="overview">
+     </div>
+
+     <section class="panel" id="official-release-panel">
+      <span class="eyebrow">OWNER ONLY · MAIN ADDON RELEASE</span>
+      <h2>Update official Kaelthor addon</h2>
+      <p>Upload the new .mcaddon, enter its version and complete changelog, then publish it as the current Velthora SMP release. Publishing updates the official download and release history served by the backend.</p>
+      <form class="form-grid" id="official-release-form" enctype="multipart/form-data">
+       <label>Version <input name="version" placeholder="7.12.7" required=""/></label>
+       <label>Release title <input name="title" placeholder="Velthora SMP main addon update" required=""/></label>
+       <label class="full-width">Release notes <textarea name="notes" placeholder="Short summary shown on Browse Mods and My Mods" required=""></textarea></label>
+       <label class="full-width">Full changelog <textarea name="changelog" rows="9" placeholder="Paste the full changelog for this release" required=""></textarea></label>
+       <label class="full-width">Updated .mcaddon file <input type="file" name="file" accept=".mcaddon" required=""/></label>
+       <button class="button" type="submit">Publish official addon update</button>
+      </form>
+      <p class="status" id="official-release-status"></p>
+     </section>
+     <section class="panel">
+      <h2>Community moderation</h2>
+      <p>Review or remove community-published addons.</p>
+      <div id="admin-mods" class="post-list"></div>
+     </section>
+     <section class="panel">
+      <h2>Forum moderation</h2>
+      <p>Review and remove forum posts that break Velthora SMP rules.</p>
+      <div id="admin-posts" class="post-list"></div>
+     </section>
+     <section class="panel">
+      <h2>Grant administrator</h2>
+      <form class="form-grid" id="admin-form">
+       <label>Bedrock username <input name="username" required=""/></label>
+       <label>XUID <input name="xuid" required=""/></label>
+       <button class="button">Grant admin</button>
+      </form>
+      <p class="status" id="status"></p>
+      <div id="admin-list" class="post-list"></div>
+     </section>
+     <section class="panel">
+      <h2>Create market product</h2>
+      <form class="form-grid" id="product-form">
+       <label>Product name <input name="name" required=""/></label>
+       <label>Price (coins) <input name="price" type="number" min="0" step="1" required=""/></label>
+       <label>Stock (-1 for unlimited) <input name="stock" type="number" value="-1"/></label>
+       <label class="full-width">Description <textarea name="description"></textarea></label>
+       <button class="button">Add product</button>
+      </form>
+      <p class="status" id="product-status"></p>
+     </section>
+     <section class="panel">
+      <h2>Admin activity</h2>
+      <div id="admin-audit" class="post-list"></div>
+     </section>
+     <section class="panel">
+      <h2>
+       Publish announcement
+      </h2>
+      <form id="announce-form">
+       <label>
+        Title
+        <input name="title" required=""/>
+       </label>
+       <label>
+        Message
+        <textarea name="body" required=""></textarea>
+       </label>
+       <button class="button">
+        Publish announcement
+       </button>
+      </form>
+      <p class="status" id="announce-status">
+      </p>
+     </section>
+     <footer class="site-footer">
+      VELTHORA
+      <span>
+       &middot;
+      </span>
+      VELTHORA SMP
+      <span>
+       &middot;
+      </span>
+      The world beyond the veil
+     </footer>
+    </div>
+   </main>
+  </div>
+  <script defer="" src="../assets/js/api.js">
+  </script>
+  <script defer="" src="../assets/js/pages.js">
+  </script>
+ </body>
+</html>
+
